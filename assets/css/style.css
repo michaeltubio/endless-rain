@@ -187,6 +187,15 @@ blockquote footer {
   margin-top: 0.75rem;
 }
 
+figure {
+  margin: 2.5rem 0;
+}
+
+figure img {
+  display: block;
+  margin: 0 auto;
+}
+
 cite {
   font-style: italic;
 }

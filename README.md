@@ -18,6 +18,7 @@ fiction/              one file per story
 
 assets/css/style.css  every page uses this one stylesheet
 assets/icons/         favicons
+assets/images/        pictures used in articles and stories
 favicon.ico           stays at the root because browsers look for it there
 
 _templates/article.html   starting point for a new article or story (not published)
