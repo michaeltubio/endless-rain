@@ -108,6 +108,10 @@ main,
   text-decoration: none;
 }
 
+.site-title img {
+  display: block;
+}
+
 .site-title:hover {
   color: var(--accent);
 }
